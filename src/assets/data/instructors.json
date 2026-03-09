@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "expertise": "Angular",
+    "email": "alice@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "expertise": "TypeScript",
+    "email": "bob@example.com"
+  }
+]

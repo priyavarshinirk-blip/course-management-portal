@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Angular Basics",
+    "description": "Learn the fundamentals of the Angular framework.",
+    "duration": "10h",
+    "category": "Web Development",
+    "price": 99,
+    "instructorId": 1,
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "TypeScript Deep Dive",
+    "description": "Master TypeScript with advanced concepts.",
+    "duration": "8h",
+    "category": "Programming",
+    "price": 79,
+    "instructorId": 2,
+    "featured": false
+  }
+]
